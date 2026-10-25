@@ -1,0 +1,11 @@
+[[refs]]
+type = "self"
+repo = "vllm-router"
+ref = "main"
+description = "The FES router fork this submodule checks out; its codekeeper index."
+
+[[refs]]
+type = "upstream"
+repo = "vllm-upstream"
+ref = "main"
+description = "Upstream vLLM; the router serves the PD-disagg and cluster chat paths."
